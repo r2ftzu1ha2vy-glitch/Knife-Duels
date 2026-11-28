@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Knife Duels</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div class="h" id="vig"></div><div class="h" id="cross"></div>
+<div class="h" id="top"></div><div class="h" id="msg"></div><div class="h" id="sub"></div>
+<div class="h" id="feed"></div><div class="h" id="hpt"></div><div class="h" id="hp"><div id="hpf"></div></div>
+<div class="h" id="help">WASD move · Space jump · Shift slide · click stab · F / right-click throw<br>Click the game to capture the mouse · Esc releases it</div>
+<div id="auth"><form id="auth-form" autocomplete="on">
+  <h1>Knife Duels</h1>
+  <div class="tabs"><button type="button" id="tab-in" class="on">Sign in</button><button type="button" id="tab-up">Sign up</button></div>
+  <input id="f-name" type="text" placeholder="Display name (optional)" maxlength="20" autocomplete="nickname" hidden>
+  <input id="f-email" type="email" placeholder="Email" required autocomplete="email">
+  <input id="f-pw" type="password" placeholder="Password (6+ characters)" required minlength="6" autocomplete="current-password">
+  <button id="f-go" type="submit" class="go">Sign in</button>
+  <div class="or">or</div>
+  <button id="f-google" type="button" class="g">Continue with Google</button>
+  <button id="f-reset" type="button" class="link">Forgot password?</button>
+  <div id="auth-msg" role="alert"></div>
+</form></div>
+<div id="who" hidden><span id="who-name"></span><button id="who-out" type="button">Sign out</button></div>
+<!-- Pinned Three.js r147 (last release shipping examples/js globals). -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
+<!-- Firebase compat SDK (classic scripts, pinned). -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="src/firebase-config.js"></script>
+<script src="src/auth.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
